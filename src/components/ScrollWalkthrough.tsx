@@ -4,9 +4,9 @@ import { Droplets, Flame, Sparkles, Wind } from 'lucide-react';
 import { RippleButton } from './RippleButton';
 import { ResilientImage } from './ResilientImage';
 
-const SANCTUARY_IMG = '/src/assets/images/walkthrough_sanctuary_1798524008598.jpg';
-const HAIR_MOTION_IMG = '/src/assets/images/walkthrough_hair_motion_1798524008222.jpg';
-const RITUAL_TABLE_IMG = '/src/assets/images/walkthrough_ritual_table_1798524009497.jpg';
+const SANCTUARY_IMG = 'src/assets/images/walkthrough_sanctuary_1798524008598.jpg';
+const HAIR_MOTION_IMG = 'src/assets/images/walkthrough_hair_motion_1798524008222.jpg';
+const RITUAL_TABLE_IMG = 'src/assets/images/walkthrough_ritual_table_1798524009497.jpg';
 
 const CHAPTERS = [
   { id: 0, label: '01 / The Sanctuary', stop: 0.08 },
