@@ -1,0 +1,6 @@
+{
+  "name": "Royal Beautician Spa",
+  "description": "Mysuru's newest destination for hair in motion, bespoke colour, and restorative spa rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

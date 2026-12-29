@@ -1,0 +1,1069 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Beautician Spa — Mysuru | Hair in Motion &amp; Spa Rituals</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2a3356d88dbc7752===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-aubergine': '#24102F',
+        'orchid': '#C2479B',
+        'pale-lilac': '#E9DDF2',
+        'chrome-silver': '#C9CCD6',
+        'pure-white': '#FFFFFF',
+        'primary': '#24102F',
+        'on-primary': '#FFFFFF',
+        'secondary': '#A32C81',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#24102F',
+        'surface-container-low': '#F8EEF7',
+        'surface-container': '#E9DDF2',
+        'surface-container-high': '#DFD0EB',
+        'on-surface-variant': '#553E60',
+        'outline': '#C9CCD6',
+        'outline-strong': '#876E93',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section-y': '80px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.6px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'strand-flow': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'strand-flow': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'strand-flow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: auto; }
+    body { overflow-x: hidden; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    /* Horizontal scroll snap on mobile */
+    .services-snap {
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .services-snap::-webkit-scrollbar { display: none; }
+    .service-card-snap { scroll-snap-align: start; }
+
+    /* Stylist portrait motion state */
+    @keyframes hairMotionPan {
+      0% { transform: scale(1.03) translate3d(0, 0, 0); }
+      50% { transform: scale(1.1) translate3d(-1.5%, -2%, 0); }
+      100% { transform: scale(1.03) translate3d(0, 0, 0); }
+    }
+    .stylist-card.is-playing .stylist-media {
+      animation: hairMotionPan 5s ease-in-out infinite;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .stylist-card:hover .stylist-media {
+        animation: hairMotionPan 5s ease-in-out infinite;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .stylist-card.is-playing .stylist-media,
+      .stylist-card:hover .stylist-media {
+        animation: none !important;
+      }
+    }
+
+    /* Before/After slider */
+    .ba-container {
+      touch-action: pan-y;
+      user-select: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-orchid selection:text-pure-white">
+
+  <!-- Continuous Page-Linking Strand (Fixed SVG Overlay) -->
+  <div class="pointer-events-none fixed inset-y-0 right-md md:right-xl z-20 w-8 hidden sm:block" aria-hidden="true">
+    <svg viewBox="0 0 32 1000" preserveAspectRatio="none" class="w-full h-full">
+      <path id="continuous-strand" d="M16,0 C28,160 4,320 16,500 C28,680 4,840 16,1000" fill="none" stroke="#C2479B" stroke-width="1.5" stroke-opacity="0.55"></path>
+    </svg>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-40 bg-deep-aubergine border-b border-outline-strong">
+    <div class="max-w-7xl mx-auto px-md md:px-xl h-16 flex items-center justify-between gap-md">
+      <a href="#hero" class="font-display text-title-md sm:text-title-lg md:text-headline-md text-on-primary tracking-tight">
+        Royal Beautician Spa
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-xl" aria-label="Primary navigation">
+        <a href="#services" class="font-label text-label-lg text-pale-lilac hover:text-pure-white transition-colors duration-state-change">Services</a>
+        <a href="#transformations" class="font-label text-label-lg text-pale-lilac hover:text-pure-white transition-colors duration-state-change">Transformations</a>
+        <a href="#colour-studio" class="font-label text-label-lg text-pale-lilac hover:text-pure-white transition-colors duration-state-change">Colour Studio</a>
+        <a href="#stylists" class="font-label text-label-lg text-pale-lilac hover:text-pure-white transition-colors duration-state-change">Stylists</a>
+        <a href="#visit" class="font-label text-label-lg text-pale-lilac hover:text-pure-white transition-colors duration-state-change">Visit Us</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn shrink-0 inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-md md:px-lg py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-orchid focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white">
+          <span data-design-text-token="label-lg">Book Now</span>
+        </a>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-strong text-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden bg-deep-aubergine border-t border-outline-strong px-md py-lg">
+      <nav class="flex flex-col gap-md" aria-label="Mobile navigation">
+        <a href="#services" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Services</a>
+        <a href="#transformations" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Transformations</a>
+        <a href="#colour-studio" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Colour Studio</a>
+        <a href="#stylists" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Stylists</a>
+        <a href="#offer" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Opening Offer</a>
+        <a href="#visit" class="mobile-nav-link font-label text-label-lg text-pale-lilac py-xs">Visit Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO: Three.js Flowing Hair Strands -->
+    <section id="hero" class="relative min-h-screen bg-deep-aubergine text-on-primary flex items-center justify-center overflow-hidden px-md md:px-xl py-3xl">
+      <canvas id="hero-strands-canvas" class="absolute inset-0 w-full h-full block" aria-hidden="true"></canvas>
+
+      <!-- Subtle fallback wave for reduced motion / no WebGL -->
+      <div id="hero-static-fallback" class="hidden absolute inset-0 pointer-events-none opacity-30" aria-hidden="true">
+        <svg viewBox="0 0 1440 800" preserveAspectRatio="none" class="w-full h-full">
+          <path d="M0,320 C360,180 720,480 1440,260" fill="none" stroke="#C2479B" stroke-width="2"></path>
+          <path d="M0,400 C420,260 880,540 1440,340" fill="none" stroke="#E9DDF2" stroke-width="1"></path>
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-lg">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-pale-lilac">
+          Chamrajpura, Mysuru · Hair &amp; Spa Sanctuary
+        </span>
+
+        <h1 id="hero-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-pure-white text-balance transition-transform duration-strand-flow">
+          Royal Beautician Spa
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-pale-lilac max-w-prose text-pretty">
+          Mysuru’s newest destination for hair in motion, bespoke colour, and restorative spa rituals. Move your cursor or finger to part the strands.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-md pt-sm">
+          <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-xl py-md font-label text-label-lg transition-colors duration-state-change hover:bg-orchid focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white">
+            <span data-design-text-token="label-lg">Book Appointment</span>
+          </a>
+
+          <a href="#services" class="inline-flex items-center justify-center rounded-full border border-outline-strong text-pure-white px-xl py-md font-label text-label-lg transition-colors duration-state-change hover:bg-primary">
+            <span>Explore Services</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES: Horizontal Scrolling Gallery -->
+    <section id="services" class="bg-surface text-on-surface py-section-y border-b border-outline overflow-hidden">
+      <div class="max-w-7xl mx-auto px-md md:px-xl mb-xl flex flex-col md:flex-row md:items-end justify-between gap-md">
+        <div class="flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Curated Menu</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Services in Motion
+          </h2>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+          Select any service to view full ritual details, duration, and direct booking.
+        </p>
+      </div>
+
+      <!-- Horizontal Track -->
+      <div id="services-pin-wrapper" class="max-w-7xl mx-auto px-md md:px-xl">
+        <div id="services-track" class="services-snap flex lg:grid lg:grid-cols-5 gap-md overflow-x-auto lg:overflow-visible pb-md">
+          <!-- Service 1 -->
+          <article role="button" tabindex="0" data-service-id="deep-tissue" data-service-name="Deep Tissue Massage" data-service-price="₹499 – ₹3,599" data-service-duration="[DURATION]" data-service-desc="Targeted deep-pressure bodywork to release chronic muscle tension and restore mobility." class="service-card service-card-snap shrink-0 w-72 lg:w-auto rounded-lg bg-surface-container-low border border-outline p-lg flex flex-col justify-between gap-md cursor-pointer transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="flex flex-col gap-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDa_REpPy4sLEQ_QTkQjrx3NuBZ1IL0fLb9WLrGh2M-Ba-Twketa6BLTtBm6YotruXt_pBmTqhk0vMZ2g94uCRXoGOEHwIodrh0HKOpz1d-ea2lhGXZtGlnUL7hkFUkFgKOiF3E6xgwWqKfiXW-U4lKvwW54qYctfhfSBl8QmCvcsqjacDn0d_FjcBSzzu5_SeJDM0G7p2NM3CR-F6BqNlxoA2CVlUf8nDh-O7taQCHsym50As" alt="Deep Tissue Massage ritual at Royal Beautician Spa" class="w-full h-44 object-cover rounded" data-stitch-original-src="cd4852d6c233fe1e===../../images/service_spa.jpg">
+              <span class="font-label text-label-sm uppercase text-secondary tabular-nums">₹499 – ₹3,599</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Deep Tissue Massage</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Targeted tension &amp; muscle release.</p>
+            </div>
+            <span class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface">
+              <span>View details</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Service 2 -->
+          <article role="button" tabindex="0" data-service-id="thai" data-service-name="Dry Thai Massage" data-service-price="₹999 – ₹2,999" data-service-duration="[DURATION]" data-service-desc="Traditional assisted stretching and rhythmic acupressure along energy lines." class="service-card service-card-snap shrink-0 w-72 lg:w-auto rounded-lg bg-surface-container-low border border-outline p-lg flex flex-col justify-between gap-md cursor-pointer transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="flex flex-col gap-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrArNpseyrzuXlLfqCYMlaqpTEsYjNrLLSQJhbByAFB6TVBHq9JcqYbmOOj61mgc7XI7U-4Zxc5-f2kO5lIAhFLBWObWgDeIFxmO1Baq1Y_uSikgJU195VtSXWpPLdhAWfPAKHT-zPOqZIeihKeFIcw-xGGaSslAT1qNjmt5IdYOM7KCkOJIPhVP6pO1IN6DPCS-vaIhgI9hMG6SBZlyKEoWVY18hcDG4JcSPxKxTJTLnbFm0js" alt="Dry Thai Massage at Royal Beautician Spa" class="w-full h-44 object-cover rounded" data-stitch-original-src="1e91bcbbe382e79f===../../images/service_hair.jpg">
+              <span class="font-label text-label-sm uppercase text-secondary tabular-nums">₹999 – ₹2,999</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Dry Thai Massage</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Acupressure &amp; guided stretching.</p>
+            </div>
+            <span class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface">
+              <span>View details</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Service 3 -->
+          <article role="button" tabindex="0" data-service-id="balinese" data-service-name="Balinese Massage" data-service-price="₹1,299 – ₹4,599" data-service-duration="[DURATION]" data-service-desc="Full-body holistic ritual combining gentle stretches, skin rolling, and warm aromatic oils." class="service-card service-card-snap shrink-0 w-72 lg:w-auto rounded-lg bg-surface-container-low border border-outline p-lg flex flex-col justify-between gap-md cursor-pointer transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="flex flex-col gap-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbbpWug1TNTmnfpADvusvLUKURn1OzpsMd-2T_eTyWbRvP3QvsbH1Jr3mpYlmedmWofagYu_ePN_x3aUZfEKUocsKe7jpgn_rPhQQVllVaZa09_rwcyEQ-fhY9NfrNURfJgNeeMx9QBjK4i0Kowsmvc0z2dz9IdVtjVhqbmgiWtGfwREbzRxCal31ebewBRRJKdfPWXbTK9lT49QXaHufgi5UNCiThuIguS8oDNoM9LCSXmN-S" alt="Balinese Massage and relaxation ritual" class="w-full h-44 object-cover rounded" data-stitch-original-src="0def8e719b03c455===../../images/shade_orchid.jpg">
+              <span class="font-label text-label-sm uppercase text-secondary tabular-nums">₹1,299 – ₹4,599</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Balinese Massage</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Holistic oil &amp; gentle stretch ritual.</p>
+            </div>
+            <span class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface">
+              <span>View details</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Service 4 -->
+          <article role="button" tabindex="0" data-service-id="aroma" data-service-name="Aroma &amp; Swedish Massage" data-service-price="₹900 – ₹3,599" data-service-duration="[DURATION]" data-service-desc="Calming botanical essential oils with long, flowing Swedish strokes to quiet the nervous system." class="service-card service-card-snap shrink-0 w-72 lg:w-auto rounded-lg bg-surface-container-low border border-outline p-lg flex flex-col justify-between gap-md cursor-pointer transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="flex flex-col gap-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrABSgGFzL7Z8AaJjRB9a4dtmTv2QI0YIJnUL8gPocJAh6eEk8PrldnLHOcNoyZv_gLbmAA_P_ckXyVtZ_mZ9lHUskB35Cb7vwjjkM6WqSTxhjFX-xzErD_7KgkIZATorqKpv7OGKLG5hfs4FEldZLRhGviy3s0SnhhzJ-ExHCZgK5C0rXmswpB0rjemQcEOUBBT4qY_KKjKpdpV2tB7ei93v1RgoEDtOoP-KCSopNYZenz_jYmozfd6ww" alt="Aroma and Swedish massage ritual" class="w-full h-44 object-cover rounded" data-stitch-original-src="ab7e55835f6884e2===../../images/shade_aubergine.jpg">
+              <span class="font-label text-label-sm uppercase text-secondary tabular-nums">₹900 – ₹3,599</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Aroma &amp; Swedish</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Botanical oils &amp; flowing strokes.</p>
+            </div>
+            <span class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface">
+              <span>View details</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Service 5 -->
+          <article role="button" tabindex="0" data-service-id="hot-stone" data-service-name="Hot Stone Massage" data-service-price="₹999 – ₹2,599" data-service-duration="[DURATION]" data-service-desc="Smooth heated basalt stones placed along key points to melt deep-seated fatigue." class="service-card service-card-snap shrink-0 w-72 lg:w-auto rounded-lg bg-surface-container-low border border-outline p-lg flex flex-col justify-between gap-md cursor-pointer transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="flex flex-col gap-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxQ4Lmm_44yu5MFeFs5aoL8T2fggw5JtTc4LKDFa0LFeZj7DI60g0OcJpjr6DTBjyVkKXqRanPeWfoaaF_Bze5wRXNcW6lNCbvHR71t9-gBjCldeqasG9LVES-pEZCngHVZ9xIIrkl0aDYpaX2TQk5oiaB0uDqYu73slUutYLSJJuctwgBW4TsOIyFGdwU2tDvgG1Z_SVpkJnmOOZ6pOz-ADzN1Ly6cbvkx9nU8JDRIK8xSJOF0vCC" alt="Hot Stone Massage ritual" class="w-full h-44 object-cover rounded" data-stitch-original-src="0d294dcb83474baa===../../images/shade_espresso.jpg">
+              <span class="font-label text-label-sm uppercase text-secondary tabular-nums">₹999 – ₹2,599</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Hot Stone Massage</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-balance">Heated basalt stones &amp; deep calm.</p>
+            </div>
+            <span class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface">
+              <span>View details</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+        </div>
+
+        <!-- Expanded Service Detail Drawer (Inline Progressive Disclosure) -->
+        <div id="service-detail-panel" hidden class="mt-lg rounded-xl bg-surface-container border border-outline-strong p-lg md:p-xl">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-lg">
+            <div class="flex flex-col gap-xs max-w-prose">
+              <span id="detail-meta" class="font-label text-label-sm uppercase text-secondary tabular-nums">[PRICE] · [DURATION]</span>
+              <h3 id="detail-title" class="font-headline text-headline-md text-on-surface">Service Title</h3>
+              <p id="detail-desc" class="font-body text-body-md text-on-surface-variant">Service description.</p>
+            </div>
+            <div class="flex items-center gap-sm shrink-0">
+              <button id="detail-book-btn" type="button" class="rounded-full bg-secondary text-on-secondary px-lg py-sm font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                Book This Service
+              </button>
+              <button id="detail-close-btn" type="button" aria-label="Close service details" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-strong text-on-surface bg-surface hover:bg-surface-container-low">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TRANSFORMATIONS & 4. COLOUR STUDIO (Editorial Split) -->
+    <section class="bg-surface-container-low text-on-surface py-section-y border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-2 gap-2xl items-start">
+
+        <!-- 3. Transformations: Draggable Before / After Slider -->
+        <div id="transformations" class="flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Real Results</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Transformations
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant">
+              Drag the divider—or tap either side—to compare before and after silk-gloss treatment.
+            </p>
+          </div>
+
+          <div id="ba-slider" class="ba-container relative w-full aspect-[3/4] max-w-md rounded-xl overflow-hidden border border-outline-strong bg-surface" role="slider" aria-label="Before and after hair transformation slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+            <!-- After Image (Base) -->
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaba0Urb370f31KVMAfTQMfDK25JIaRNnk9uYFJ5NnzOJTFvF0ySgJIsfe7eStGb8W4bhSrzkpGywWnI2TaLyJnKJur-FWTsFczLy38i_DTbkbwEUuXLOpcXofC2PPG4n424TAIQqGM3aqSkroBn1K1P6drFBBCgvXZYoDdfBJIMRqoqgfD718_YJ4a2GI5uwNa72_fYKRjNl_lxtZRqHHZ4wQ4eflg0Tc2jgsbmimtJaySgPn9aktdw" alt="After treatment: glossy smooth dark hair" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="510104f9c76ca45f===../../images/transform_after.jpg">
+            <!-- Before Image (Clipped) -->
+            <div id="ba-before-layer" class="absolute inset-0 overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3PqKjh_IeiCWn958OAk4d6FoUHXYqQLPApH0QiMHjE1uGD2Co6tVHQQPKnuLvg4wV42l64e8Au3HIn4s8gC0n5g7vQqCNJojC2WHwoQsn7TfJv160r24GDB9FR4dc0MtiCwbWnDIOgSfUG49kkYJfvREzai6_GMFy-FvIStT2NCmYQZfy4LaUyBLhUbL_I1--Ujq0gkebUwGnS3vj31IhL5Z1XZqpxU2NFadLfqW_ZS8g7Bvkb1R7IQ" alt="Before treatment: natural unstyled hair" class="w-full h-full object-cover" data-stitch-original-src="3abca46b01ecf217===../../images/transform_before.jpg">
+            </div>
+
+            <!-- Labels -->
+            <span class="absolute top-md left-md rounded-full bg-deep-aubergine text-pure-white px-md py-xs font-label text-label-sm uppercase">Before</span>
+            <span class="absolute top-md right-md rounded-full bg-secondary text-on-secondary px-md py-xs font-label text-label-sm uppercase">After</span>
+
+            <!-- Handle -->
+            <div id="ba-handle" class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 bg-pure-white pointer-events-none">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-pure-white border-2 border-secondary flex items-center justify-center text-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">drag_indicator</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Colour Studio: Tap a Shade -->
+        <div id="colour-studio" class="flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Interactive Palette</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Colour Studio
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant">
+              Tap a shade below to preview how each tone catches the light.
+            </p>
+          </div>
+
+          <div class="relative w-full aspect-[3/4] max-w-md rounded-xl overflow-hidden border border-outline-strong bg-surface">
+            <img id="colour-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrABSgGFzL7Z8AaJjRB9a4dtmTv2QI0YIJnUL8gPocJAh6eEk8PrldnLHOcNoyZv_gLbmAA_P_ckXyVtZ_mZ9lHUskB35Cb7vwjjkM6WqSTxhjFX-xzErD_7KgkIZATorqKpv7OGKLG5hfs4FEldZLRhGviy3s0SnhhzJ-ExHCZgK5C0rXmswpB0rjemQcEOUBBT4qY_KKjKpdpV2tB7ei93v1RgoEDtOoP-KCSopNYZenz_jYmozfd6ww" alt="Model showcasing Deep Aubergine hair colour" class="w-full h-full object-cover transition-opacity duration-surface-enter" data-stitch-original-src="ab7e55835f6884e2===../../images/shade_aubergine.jpg">
+            <div class="absolute bottom-md left-md right-md rounded-lg bg-deep-aubergine p-md flex items-center justify-between gap-md">
+              <div>
+                <span class="font-label text-label-sm uppercase text-pale-lilac block">Selected Shade</span>
+                <span id="colour-shade-name" class="font-headline text-title-lg text-pure-white">Deep Aubergine</span>
+              </div>
+              <a href="#booking" id="colour-book-link" class="rounded-full bg-secondary text-on-secondary px-md py-xs font-label text-label-sm">
+                Book Shade
+              </a>
+            </div>
+          </div>
+
+          <!-- Shade Swatches (48px+ touch targets) -->
+          <div class="flex flex-wrap items-center gap-md" role="radiogroup" aria-label="Choose hair colour shade">
+            <button type="button" data-shade-name="Deep Aubergine" data-shade-img="../../images/shade_aubergine.jpg" aria-checked="true" role="radio" class="shade-btn inline-flex items-center gap-sm rounded-full border-2 border-secondary bg-surface px-md py-sm font-label text-label-lg text-on-surface">
+              <span class="w-5 h-5 rounded-full bg-deep-aubergine border border-outline" aria-hidden="true"></span>
+              <span>Aubergine</span>
+            </button>
+
+            <button type="button" data-shade-name="Orchid Rose" data-shade-img="../../images/shade_orchid.jpg" aria-checked="false" role="radio" class="shade-btn inline-flex items-center gap-sm rounded-full border border-outline-strong bg-surface px-md py-sm font-label text-label-lg text-on-surface">
+              <span class="w-5 h-5 rounded-full bg-orchid border border-outline" aria-hidden="true"></span>
+              <span>Orchid Rose</span>
+            </button>
+
+            <button type="button" data-shade-name="Espresso Gloss" data-shade-img="../../images/shade_espresso.jpg" aria-checked="false" role="radio" class="shade-btn inline-flex items-center gap-sm rounded-full border border-outline-strong bg-surface px-md py-sm font-label text-label-lg text-on-surface">
+              <span class="w-5 h-5 rounded-full bg-on-surface-variant border border-outline" aria-hidden="true"></span>
+              <span>Espresso</span>
+            </button>
+
+            <button type="button" data-shade-name="Caramel Honey" data-shade-img="../../images/shade_honey.jpg" aria-checked="false" role="radio" class="shade-btn inline-flex items-center gap-sm rounded-full border border-outline-strong bg-surface px-md py-sm font-label text-label-lg text-on-surface">
+              <span class="w-5 h-5 rounded-full bg-pale-lilac border border-outline-strong" aria-hidden="true"></span>
+              <span>Caramel Honey</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. STYLISTS: Portraits with Hover/Tap Motion -->
+    <section id="stylists" class="bg-surface text-on-surface py-section-y border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl">
+        <div class="flex flex-col gap-xs mb-xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">The Team</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Meet Our Stylists
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            Hover on desktop or tap any portrait on mobile to preview their signature motion reel.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+          <!-- Stylist 1 -->
+          <article class="stylist-card rounded-xl bg-surface-container-low border border-outline overflow-hidden flex flex-col justify-between">
+            <div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkifl5wJnxAjQ0ayTYYX-Y8falglUjQv7_pFycxU5tU5DNHXBSj9e7QTq_4kJNLlr997qYdy7jirpBPSFmfC6Kw9BzVD759n1lfivmhPlBao6bLQvgOwpVXsHHlcC_SsmPd1OPfMTc9qf9i-Qb8yhULKXeYYrOkBmQkoRM-Pzwe8zckqlKFA03XV10G02nrOzHsUhDILjrO-YV9URt7TUBmnp4FZtoRwMgWzbYcKw64NcoQA" alt="[STYLIST 1] — Senior Hair Stylist" class="stylist-media w-full h-full object-cover transition-transform duration-strand-flow" data-stitch-original-src="f8409b200db19f1f===../../images/stylist_one.jpg">
+              <button type="button" aria-pressed="false" class="stylist-motion-toggle absolute bottom-md left-md inline-flex items-center gap-xs rounded-full bg-deep-aubergine text-pure-white px-md py-xs font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+                <span>Tap for motion</span>
+              </button>
+            </div>
+            <div class="p-lg flex flex-col gap-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">[STYLIST 1 NAME]</h3>
+              <p class="font-label text-label-sm uppercase text-secondary">Senior Hair Stylist &amp; Blowout Lead</p>
+            </div>
+          </article>
+
+          <!-- Stylist 2 -->
+          <article class="stylist-card rounded-xl bg-surface-container-low border border-outline overflow-hidden flex flex-col justify-between">
+            <div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqW2S0k05g6_857KYu5fAo6ztymqoSrgsOyxY8FlKI1yh782EAN8dn8d_djMezg1ZWNe07kQcWWrxloa-YtR4lwdWwSOU9FKqtJIGHQP0w_kXyhQMM_ZrzKfiI39Av5se1MrkK5lgQs36yKdllHpe7rev1JWkraAVbkqwD_5QvxTFjWQSlmvDiUTqzNHLKMvtisJDSHdzsS_7jYrSp8vsddOyETd6wV4Rqk6TkR1it_quciXE" alt="[STYLIST 2] — Master Colourist" class="stylist-media w-full h-full object-cover transition-transform duration-strand-flow" data-stitch-original-src="0ae5c4310d4a953c===../../images/stylist_two.jpg">
+              <button type="button" aria-pressed="false" class="stylist-motion-toggle absolute bottom-md left-md inline-flex items-center gap-xs rounded-full bg-deep-aubergine text-pure-white px-md py-xs font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+                <span>Tap for motion</span>
+              </button>
+            </div>
+            <div class="p-lg flex flex-col gap-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">[STYLIST 2 NAME]</h3>
+              <p class="font-label text-label-sm uppercase text-secondary">Master Colourist</p>
+            </div>
+          </article>
+
+          <!-- Stylist 3 -->
+          <article class="stylist-card rounded-xl bg-surface-container-low border border-outline overflow-hidden flex flex-col justify-between">
+            <div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDa_REpPy4sLEQ_QTkQjrx3NuBZ1IL0fLb9WLrGh2M-Ba-Twketa6BLTtBm6YotruXt_pBmTqhk0vMZ2g94uCRXoGOEHwIodrh0HKOpz1d-ea2lhGXZtGlnUL7hkFUkFgKOiF3E6xgwWqKfiXW-U4lKvwW54qYctfhfSBl8QmCvcsqjacDn0d_FjcBSzzu5_SeJDM0G7p2NM3CR-F6BqNlxoA2CVlUf8nDh-O7taQCHsym50As" alt="[STYLIST 3] — Lead Spa Therapist" class="stylist-media w-full h-full object-cover transition-transform duration-strand-flow" data-stitch-original-src="cd4852d6c233fe1e===../../images/service_spa.jpg">
+              <button type="button" aria-pressed="false" class="stylist-motion-toggle absolute bottom-md left-md inline-flex items-center gap-xs rounded-full bg-deep-aubergine text-pure-white px-md py-xs font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+                <span>Tap for motion</span>
+              </button>
+            </div>
+            <div class="p-lg flex flex-col gap-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">[STYLIST 3 NAME]</h3>
+              <p class="font-label text-label-sm uppercase text-secondary">Lead Spa &amp; Ritual Therapist</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OPENING OFFER: Real Countdown to 31 Dec 2026 -->
+    <section id="offer" class="bg-deep-aubergine text-on-primary py-section-y border-b border-outline-strong">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-2xl">
+        <div class="flex flex-col gap-sm max-w-xl">
+          <span class="font-label text-label-sm uppercase text-pale-lilac">Opening Offer · 17 Dec – 31 Dec 2026</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white">
+            Weekdays Offer: 20% Discount
+          </h2>
+          <p class="font-body text-body-lg text-pale-lilac">
+            Celebrate our launch in Mysuru with 20% off weekday appointments through 31 December 2026.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-start lg:items-end gap-lg">
+          <div class="grid grid-cols-4 gap-sm md:gap-md text-center" aria-label="Offer countdown">
+            <div class="rounded-lg border border-outline-strong px-md py-sm min-w-[68px]">
+              <span id="cd-days" class="font-display text-headline-md text-pure-white tabular-nums block">00</span>
+              <span class="font-label text-label-sm uppercase text-pale-lilac">Days</span>
+            </div>
+            <div class="rounded-lg border border-outline-strong px-md py-sm min-w-[68px]">
+              <span id="cd-hours" class="font-display text-headline-md text-pure-white tabular-nums block">00</span>
+              <span class="font-label text-label-sm uppercase text-pale-lilac">Hrs</span>
+            </div>
+            <div class="rounded-lg border border-outline-strong px-md py-sm min-w-[68px]">
+              <span id="cd-mins" class="font-display text-headline-md text-pure-white tabular-nums block">00</span>
+              <span class="font-label text-label-sm uppercase text-pale-lilac">Min</span>
+            </div>
+            <div class="rounded-lg border border-outline-strong px-md py-sm min-w-[68px]">
+              <span id="cd-secs" class="font-display text-headline-md text-pure-white tabular-nums block">00</span>
+              <span class="font-label text-label-sm uppercase text-pale-lilac">Sec</span>
+            </div>
+          </div>
+
+          <a href="#booking" id="claim-offer-btn" class="magnetic-btn inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-xl py-md font-label text-label-lg hover:bg-orchid transition-colors duration-state-change">
+            Claim 20% Weekday Offer
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BOOKING: Multi-step -> WhatsApp Confirmation -->
+    <section id="booking" class="bg-surface-container-low text-on-surface py-section-y border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+
+        <!-- Left: 3-Step Selector -->
+        <div class="lg:col-span-7 flex flex-col gap-xl">
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label-sm uppercase text-secondary">Reserve Your Chair</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Book an Appointment
+            </h2>
+          </div>
+
+          <!-- Step 1: Service -->
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface">1. Choose a service</h3>
+            <div class="flex flex-wrap gap-sm" id="booking-services">
+              <button type="button" data-book-service="Deep Tissue Massage" class="book-service-chip rounded-full border-2 border-secondary bg-surface text-on-surface px-md py-sm font-label text-label-lg">Deep Tissue Massage</button>
+              <button type="button" data-book-service="Dry Thai Massage" class="book-service-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">Dry Thai Massage</button>
+              <button type="button" data-book-service="Balinese Massage" class="book-service-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">Balinese Massage</button>
+              <button type="button" data-book-service="Aroma &amp; Swedish Massage" class="book-service-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">Aroma &amp; Swedish</button>
+              <button type="button" data-book-service="Hot Stone Massage" class="book-service-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">Hot Stone Massage</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Stylist -->
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface">2. Preferred stylist</h3>
+            <div class="flex flex-wrap gap-sm" id="booking-stylists">
+              <button type="button" data-book-stylist="First Available" class="book-stylist-chip rounded-full border-2 border-secondary bg-surface text-on-surface px-md py-sm font-label text-label-lg">First Available</button>
+              <button type="button" data-book-stylist="[STYLIST 1 NAME]" class="book-stylist-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">[STYLIST 1 NAME]</button>
+              <button type="button" data-book-stylist="[STYLIST 2 NAME]" class="book-stylist-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">[STYLIST 2 NAME]</button>
+              <button type="button" data-book-stylist="[STYLIST 3 NAME]" class="book-stylist-chip rounded-full border border-outline-strong bg-surface text-on-surface px-md py-sm font-label text-label-lg">[STYLIST 3 NAME]</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Date & Time -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+            <label class="flex flex-col gap-xs">
+              <span class="font-title text-title-md text-on-surface">3. Date</span>
+              <input id="booking-date" type="date" class="rounded-lg border border-outline-strong bg-surface text-on-surface px-md py-sm font-body text-body-md focus:border-secondary focus:ring-secondary">
+            </label>
+            <label class="flex flex-col gap-xs">
+              <span class="font-title text-title-md text-on-surface">Preferred time</span>
+              <select id="booking-time" class="rounded-lg border border-outline-strong bg-surface text-on-surface px-md py-sm font-body text-body-md focus:border-secondary focus:ring-secondary">
+                <option value="10:30 AM">10:30 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="02:30 PM">02:30 PM</option>
+                <option value="04:30 PM">04:30 PM</option>
+                <option value="06:00 PM">06:00 PM</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Right: Live Summary + WhatsApp CTA -->
+        <aside class="lg:col-span-5 rounded-xl bg-surface border border-outline-strong p-lg md:p-xl flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs border-b border-outline pb-md">
+            <span class="font-label text-label-sm uppercase text-secondary">Appointment Summary</span>
+            <h3 class="font-headline text-headline-md text-on-surface">Royal Beautician Spa</h3>
+          </div>
+
+          <dl class="flex flex-col gap-sm font-body text-body-md">
+            <div class="flex justify-between gap-md">
+              <dt class="text-on-surface-variant">Service</dt>
+              <dd id="summary-service" class="font-title text-on-surface text-right">Deep Tissue Massage</dd>
+            </div>
+            <div class="flex justify-between gap-md">
+              <dt class="text-on-surface-variant">Stylist</dt>
+              <dd id="summary-stylist" class="font-title text-on-surface text-right">First Available</dd>
+            </div>
+            <div class="flex justify-between gap-md">
+              <dt class="text-on-surface-variant">When</dt>
+              <dd id="summary-when" class="font-title text-on-surface text-right tabular-nums">Select date · 10:30 AM</dd>
+            </div>
+            <div id="summary-offer-row" hidden class="flex justify-between gap-md text-secondary">
+              <dt>Offer</dt>
+              <dd class="font-label text-label-lg text-right">Weekdays 20% Discount</dd>
+            </div>
+          </dl>
+
+          <a id="whatsapp-confirm-btn" href="https://wa.me/919036995282?text=Hello%20Royal%20Beautician%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="magnetic-btn inline-flex items-center justify-center gap-sm rounded-full bg-primary text-on-primary px-xl py-md font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Confirm via WhatsApp</span>
+          </a>
+
+          <p class="font-body text-body-md text-on-surface-variant">
+            Or call us directly at <a href="tel:+919036995282" class="text-secondary underline tabular-nums">090369 95282</a>.
+          </p>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 8. VISIT US: Map, Address, Hours, Instagram -->
+    <section id="visit" class="bg-surface text-on-surface py-section-y">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-6 rounded-xl bg-surface-container border border-outline-strong p-xl flex flex-col gap-md">
+          <div class="flex items-center gap-sm text-secondary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-sm uppercase">Chamrajpura · Mysuru</span>
+          </div>
+          <h3 class="font-headline text-headline-md text-on-surface">Find Us Near Jagan Mohan Palace</h3>
+          <p class="font-body text-body-md text-on-surface-variant">
+            Republic Sports, Jagan Mohan Palace, near Deshika Road, Subbarayanakere, Chamrajpura, Mysuru, Karnataka 570004
+          </p>
+          <a href="https://maps.app.goo.gl/Er747V4nznSFMGnY7?g_st=aw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs font-label text-label-lg text-secondary hover:text-primary">
+            <span>Open in Google Maps</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-lg">
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label-sm uppercase text-secondary">Visit Royal Beautician Spa</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Hours &amp; Contact
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+            <div class="flex flex-col gap-xs border-t border-outline pt-md">
+              <span class="font-label text-label-sm uppercase text-on-surface-variant">Opening Hours</span>
+              <p class="font-body text-body-lg text-on-surface">Mon – Sun: 9:00 AM – 8:30 PM</p>
+            </div>
+            <div class="flex flex-col gap-xs border-t border-outline pt-md">
+              <span class="font-label text-label-sm uppercase text-on-surface-variant">Phone &amp; WhatsApp</span>
+              <a href="tel:+919036995282" class="font-body text-body-lg text-on-surface hover:text-secondary tabular-nums">090369 95282</a>
+            </div>
+            <div class="flex flex-col gap-xs border-t border-outline pt-md sm:col-span-2">
+              <span class="font-label text-label-sm uppercase text-on-surface-variant">Instagram</span>
+              <p class="font-body text-body-lg text-on-surface">[@INSTAGRAM_HANDLE]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Floating Book Pill -->
+  <a href="#booking" class="md:hidden fixed bottom-md right-md z-40 inline-flex items-center gap-xs rounded-full bg-secondary text-on-secondary px-lg py-sm font-label text-label-lg border border-pure-white">
+    <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+    <span>Book</span>
+  </a>
+
+  <!-- Runtime Libraries (Classic Scripts) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <script>
+    (function () {
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+      const isLowPower = (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) || window.innerWidth < 768;
+
+      // 1. Mobile Menu Toggle
+      const menuBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Smooth Scrolling (Lenis + GSAP ScrollTrigger)
+      if (!prefersReducedMotion && typeof Lenis !== 'undefined' && typeof gsap !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+        const lenis = new Lenis({
+          duration: 1.1,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true
+        });
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => {
+          lenis.raf(time * 1000);
+        });
+        gsap.ticker.lagSmoothing(0);
+      }
+
+      // 3. Continuous Page-Linking Strand
+      const strandPath = document.getElementById('continuous-strand');
+      if (strandPath && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined' && !prefersReducedMotion) {
+        const len = strandPath.getTotalLength();
+        strandPath.style.strokeDasharray = String(len);
+        strandPath.style.strokeDashoffset = String(len);
+        gsap.to(strandPath, {
+          strokeDashoffset: 0,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: document.body,
+            start: 'top top',
+            end: 'bottom bottom',
+            scrub: 0.4
+          }
+        });
+      }
+
+      // 4. Magnetic Buttons (Desktop fine pointer only)
+      if (!prefersReducedMotion && isFinePointer && typeof gsap !== 'undefined') {
+        document.querySelectorAll('.magnetic-btn').forEach((btn) => {
+          const xTo = gsap.quickTo(btn, 'x', { duration: 0.35, ease: 'power3.out' });
+          const yTo = gsap.quickTo(btn, 'y', { duration: 0.35, ease: 'power3.out' });
+          btn.addEventListener('mousemove', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.22;
+            const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+            xTo(dx);
+            yTo(dy);
+          });
+          btn.addEventListener('mouseleave', () => {
+            xTo(0);
+            yTo(0);
+          });
+        });
+      }
+
+      // 5. Three.js Hero Flowing Hair Strands
+      const canvas = document.getElementById('hero-strands-canvas');
+      const staticFallback = document.getElementById('hero-static-fallback');
+      if (prefersReducedMotion || typeof THREE === 'undefined' || !canvas) {
+        if (staticFallback) staticFallback.classList.remove('hidden');
+      } else {
+        try {
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(45, canvas.clientWidth / Math.max(1, canvas.clientHeight), 0.1, 100);
+          camera.position.z = 8;
+
+          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: !isLowPower });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isLowPower ? 1.5 : 2));
+          renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+
+          const strandCount = isLowPower ? 18 : 34;
+          const segments = isLowPower ? 32 : 56;
+          const strands = [];
+          const colors = [0xC2479B, 0xE9DDF2, 0xC9CCD6, 0xA32C81];
+
+          for (let i = 0; i < strandCount; i++) {
+            const positions = new Float32Array((segments + 1) * 3);
+            const geo = new THREE.BufferGeometry();
+            geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+            const mat = new THREE.LineBasicMaterial({
+              color: colors[i % colors.length],
+              transparent: true,
+              opacity: i % 3 === 0 ? 0.55 : 0.3
+            });
+            const line = new THREE.Line(geo, mat);
+            scene.add(line);
+            strands.push({
+              line,
+              baseY: (i / (strandCount - 1) - 0.5) * 6.5,
+              phase: i * 0.35,
+              speed: 0.6 + (i % 5) * 0.12
+            });
+          }
+
+          const pointer = { x: 0, y: 0, targetX: 0, targetY: 0, active: false };
+          const updatePointer = (clientX, clientY) => {
+            const rect = canvas.getBoundingClientRect();
+            pointer.targetX = ((clientX - rect.left) / rect.width) * 2 - 1;
+            pointer.targetY = -(((clientY - rect.top) / rect.height) * 2 - 1);
+            pointer.active = true;
+          };
+
+          const heroEl = document.getElementById('hero');
+          heroEl.addEventListener('pointermove', (e) => updatePointer(e.clientX, e.clientY));
+          heroEl.addEventListener('touchmove', (e) => {
+            if (e.touches[0]) updatePointer(e.touches[0].clientX, e.touches[0].clientY);
+          }, { passive: true });
+          heroEl.addEventListener('pointerleave', () => { pointer.active = false; });
+
+          const onResize = () => {
+            const w = canvas.clientWidth;
+            const h = Math.max(1, canvas.clientHeight);
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+            renderer.setSize(w, h, false);
+          };
+          window.addEventListener('resize', onResize);
+
+          let t = 0;
+          const animate = () => {
+            requestAnimationFrame(animate);
+            t += 0.015;
+            pointer.x += (pointer.targetX - pointer.x) * 0.08;
+            pointer.y += (pointer.targetY - pointer.y) * 0.08;
+
+            const spreadX = 12;
+            const px = pointer.x * 5;
+            const py = pointer.y * 3;
+
+            for (let s = 0; s < strands.length; s++) {
+              const st = strands[s];
+              const pos = st.line.geometry.attributes.position.array;
+              for (let j = 0; j <= segments; j++) {
+                const u = j / segments;
+                const x = (u - 0.5) * spreadX;
+                let y = st.baseY + Math.sin(u * 4 + t * st.speed + st.phase) * 0.45;
+                if (pointer.active) {
+                  const dx = x - px;
+                  const dy = y - py;
+                  const dist = Math.sqrt(dx * dx + dy * dy);
+                  if (dist < 2.6) {
+                    const push = (1 - dist / 2.6) * 1.15;
+                    y += (dy >= 0 ? 1 : -1) * push;
+                  }
+                }
+                const z = Math.cos(u * 3 + t + st.phase) * 0.4;
+                pos[j * 3] = x;
+                pos[j * 3 + 1] = y;
+                pos[j * 3 + 2] = z;
+              }
+              st.line.geometry.attributes.position.needsUpdate = true;
+            }
+            renderer.render(scene, camera);
+          };
+          animate();
+        } catch (err) {
+          if (staticFallback) staticFallback.classList.remove('hidden');
+        }
+      }
+
+      // 6. Services Expand-in-Place + Book Pre-fill
+      const detailPanel = document.getElementById('service-detail-panel');
+      const detailTitle = document.getElementById('detail-title');
+      const detailMeta = document.getElementById('detail-meta');
+      const detailDesc = document.getElementById('detail-desc');
+      const detailBookBtn = document.getElementById('detail-book-btn');
+      const detailCloseBtn = document.getElementById('detail-close-btn');
+      let currentExpandedService = 'Deep Tissue Massage';
+
+      document.querySelectorAll('.service-card').forEach((card) => {
+        const openCard = () => {
+          currentExpandedService = card.dataset.serviceName;
+          detailTitle.textContent = card.dataset.serviceName;
+          detailMeta.textContent = `${card.dataset.servicePrice} · ${card.dataset.serviceDuration}`;
+          detailDesc.textContent = card.dataset.serviceDesc;
+          detailPanel.removeAttribute('hidden');
+          detailPanel.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'nearest' });
+        };
+        card.addEventListener('click', openCard);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openCard();
+          }
+        });
+      });
+
+      if (detailCloseBtn) {
+        detailCloseBtn.addEventListener('click', () => detailPanel.setAttribute('hidden', ''));
+      }
+      if (detailBookBtn) {
+        detailBookBtn.addEventListener('click', () => {
+          selectBookingService(currentExpandedService);
+          document.getElementById('booking').scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+        });
+      }
+
+      // 7. Transformations Before / After Slider
+      const baSlider = document.getElementById('ba-slider');
+      const baBefore = document.getElementById('ba-before-layer');
+      const baHandle = document.getElementById('ba-handle');
+      let baPercent = 50;
+      const setBaPercent = (pct) => {
+        baPercent = Math.max(0, Math.min(100, pct));
+        baBefore.style.clipPath = `inset(0 ${100 - baPercent}% 0 0)`;
+        baHandle.style.left = `${baPercent}%`;
+        baSlider.setAttribute('aria-valuenow', String(Math.round(baPercent)));
+      };
+      if (baSlider) {
+        let dragging = false;
+        const updateFromClientX = (clientX) => {
+          const rect = baSlider.getBoundingClientRect();
+          setBaPercent(((clientX - rect.left) / rect.width) * 100);
+        };
+        baSlider.addEventListener('pointerdown', (e) => {
+          dragging = true;
+          baSlider.setPointerCapture(e.pointerId);
+          updateFromClientX(e.clientX);
+        });
+        baSlider.addEventListener('pointermove', (e) => {
+          if (dragging) updateFromClientX(e.clientX);
+        });
+        baSlider.addEventListener('pointerup', () => { dragging = false; });
+        baSlider.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft') setBaPercent(baPercent - 5);
+          if (e.key === 'ArrowRight') setBaPercent(baPercent + 5);
+        });
+      }
+
+      // 8. Colour Studio Preload & Switcher
+      const previewImg = document.getElementById('colour-preview-img');
+      const shadeNameEl = document.getElementById('colour-shade-name');
+      document.querySelectorAll('.shade-btn').forEach((btn) => {
+        const pre = new Image();
+        pre.src = btn.dataset.shadeImg;
+
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.shade-btn').forEach((b) => {
+            b.setAttribute('aria-checked', 'false');
+            b.classList.remove('border-2', 'border-secondary');
+            b.classList.add('border', 'border-outline-strong');
+          });
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.remove('border', 'border-outline-strong');
+          btn.classList.add('border-2', 'border-secondary');
+
+          previewImg.src = btn.dataset.shadeImg;
+          previewImg.alt = `Model showcasing ${btn.dataset.shadeName} hair colour`;
+          shadeNameEl.textContent = btn.dataset.shadeName;
+        });
+      });
+
+      // 9. Stylists Tap-for-Motion Toggle
+      document.querySelectorAll('.stylist-motion-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.stylist-card');
+          const playing = card.classList.toggle('is-playing');
+          btn.setAttribute('aria-pressed', String(playing));
+          const icon = btn.querySelector('.material-symbols-outlined');
+          const label = btn.querySelector('span:last-child');
+          if (icon) icon.textContent = playing ? 'pause' : 'play_arrow';
+          if (label) label.textContent = playing ? 'Pause motion' : 'Tap for motion';
+        });
+      });
+
+      // 10. Opening Offer Live Countdown (31 Dec 2026 23:59:59 IST)
+      const offerEnd = new Date('2026-12-31T23:59:59+05:30').getTime();
+      const pad = (n) => String(Math.max(0, n)).padStart(2, '0');
+      const updateCountdown = () => {
+        const diff = Math.max(0, offerEnd - Date.now());
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+        document.getElementById('cd-days').textContent = pad(d);
+        document.getElementById('cd-hours').textContent = pad(h);
+        document.getElementById('cd-mins').textContent = pad(m);
+        document.getElementById('cd-secs').textContent = pad(s);
+      };
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 11. Booking State & WhatsApp Deep Link
+      const bookingState = {
+        service: 'Deep Tissue Massage',
+        stylist: 'First Available',
+        date: '',
+        time: '10:30 AM',
+        offerApplied: false
+      };
+
+      const summaryService = document.getElementById('summary-service');
+      const summaryStylist = document.getElementById('summary-stylist');
+      const summaryWhen = document.getElementById('summary-when');
+      const summaryOfferRow = document.getElementById('summary-offer-row');
+      const waBtn = document.getElementById('whatsapp-confirm-btn');
+
+      const syncBooking = () => {
+        summaryService.textContent = bookingState.service;
+        summaryStylist.textContent = bookingState.stylist;
+        summaryWhen.textContent = `${bookingState.date || 'Select date'} · ${bookingState.time}`;
+        if (bookingState.offerApplied) {
+          summaryOfferRow.removeAttribute('hidden');
+        }
+        const msg = [
+          'Hello Royal Beautician Spa,',
+          `I would like to book: ${bookingState.service}`,
+          `Stylist: ${bookingState.stylist}`,
+          `Date & Time: ${bookingState.date || 'Flexible'} at ${bookingState.time}`,
+          bookingState.offerApplied ? 'Applying: Weekdays 20% Discount Offer' : ''
+        ].filter(Boolean).join('\n');
+        waBtn.href = `https://wa.me/919036995282?text=${encodeURIComponent(msg)}`;
+      };
+
+      function selectBookingService(name) {
+        bookingState.service = name;
+        document.querySelectorAll('.book-service-chip').forEach((c) => {
+          const active = c.dataset.bookService === name;
+          c.classList.toggle('border-2', active);
+          c.classList.toggle('border-secondary', active);
+          c.classList.toggle('border-outline-strong', !active);
+        });
+        syncBooking();
+      }
+
+      document.querySelectorAll('.book-service-chip').forEach((chip) => {
+        chip.addEventListener('click', () => selectBookingService(chip.dataset.bookService));
+      });
+      document.querySelectorAll('.book-stylist-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          bookingState.stylist = chip.dataset.bookStylist;
+          document.querySelectorAll('.book-stylist-chip').forEach((c) => {
+            const active = c === chip;
+            c.classList.toggle('border-2', active);
+            c.classList.toggle('border-secondary', active);
+            c.classList.toggle('border-outline-strong', !active);
+          });
+          syncBooking();
+        });
+      });
+      document.getElementById('booking-date').addEventListener('change', (e) => {
+        bookingState.date = e.target.value;
+        syncBooking();
+      });
+      document.getElementById('booking-time').addEventListener('change', (e) => {
+        bookingState.time = e.target.value;
+        syncBooking();
+      });
+      document.getElementById('claim-offer-btn').addEventListener('click', () => {
+        bookingState.offerApplied = true;
+        syncBooking();
+      });
+      syncBooking();
+    })();
+  </script>
+
+
+</body></html>
