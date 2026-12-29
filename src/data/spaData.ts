@@ -153,7 +153,7 @@ export const SHADES: HairShade[] = [
     name: 'Caramel Honey',
     label: 'Caramel Honey',
     swatchClass: 'bg-amber-300',
-    image: '/src/assets/images/shade_honey_1798522378746.jpg',
+    image: 'src/assets/images/shade_honey_1798522378746.jpg',
     alt: 'Model showcasing Caramel Honey balayage hair colour',
   },
 ];
@@ -179,7 +179,7 @@ export const STYLISTS: Stylist[] = [
     id: 'kavya-kulkarni',
     name: 'Kavya Kulkarni',
     role: 'Lead Spa & Ritual Therapist',
-    image: '/src/assets/images/stylist_three_1798522380517.jpg',
+    image: 'src/assets/images/stylist_three_1798522380517.jpg',
     alt: 'Kavya Kulkarni — Lead Spa and Ritual Therapist',
   },
 ];
