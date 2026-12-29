@@ -54,8 +54,8 @@ export const SERVICES: SpaService[] = [
     fullDesc:
       'Targeted deep-pressure bodywork to release chronic muscle tension, ease knots across the shoulders and lower back, and restore mobility.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDa_REpPy4sLEQ_QTkQjrx3NuBZ1IL0fLb9WLrGh2M-Ba-Twketa6BLTtBm6YotruXt_pBmTqhk0vMZ2g94uCRXoGOEHwIodrh0HKOpz1d-ea2lhGXZtGlnUL7hkFUkFgKOiF3E6xgwWqKfiXW-U4lKvwW54qYctfhfSBl8QmCvcsqjacDn0d_FjcBSzzu5_SeJDM0G7p2NM3CR-F6BqNlxoA2CVlUf8nDh-O7taQCHsym50As',
-    alt: 'Deep Tissue Massage ritual at Royal Beautician Spa',
+     'assets/aistudio/deep tissue.jpg',
+      alt: 'Deep Tissue Massage ritual at Royal Beautician Spa',
   },
   {
     id: 'thai',
@@ -67,7 +67,7 @@ export const SERVICES: SpaService[] = [
     fullDesc:
       'Traditional oil-free assisted stretching and rhythmic palm acupressure along energy lines to unlock stiffness and revive posture.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrArNpseyrzuXlLfqCYMlaqpTEsYjNrLLSQJhbByAFB6TVBHq9JcqYbmOOj61mgc7XI7U-4Zxc5-f2kO5lIAhFLBWObWgDeIFxmO1Baq1Y_uSikgJU195VtSXWpPLdhAWfPAKHT-zPOqZIeihKeFIcw-xGGaSslAT1qNjmt5IdYOM7KCkOJIPhVP6pO1IN6DPCS-vaIhgI9hMG6SBZlyKEoWVY18hcDG4JcSPxKxTJTLnbFm0js',
+      'assets/aistudio/dry thai.jpg',
     alt: 'Dry Thai Massage at Royal Beautician Spa',
   },
   {
@@ -80,7 +80,7 @@ export const SERVICES: SpaService[] = [
     fullDesc:
       'Full-body holistic ritual combining gentle stretches, skin rolling, and warm aromatic botanical oils to soothe fatigue and deepen calm.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCbbpWug1TNTmnfpADvusvLUKURn1OzpsMd-2T_eTyWbRvP3QvsbH1Jr3mpYlmedmWofagYu_ePN_x3aUZfEKUocsKe7jpgn_rPhQQVllVaZa09_rwcyEQ-fhY9NfrNURfJgNeeMx9QBjK4i0Kowsmvc0z2dz9IdVtjVhqbmgiWtGfwREbzRxCal31ebewBRRJKdfPWXbTK9lT49QXaHufgi5UNCiThuIguS8oDNoM9LCSXmN-S',
+       'assets/aistudio/balinese.jpg',
     alt: 'Balinese Massage and relaxation ritual',
   },
   {
@@ -93,7 +93,7 @@ export const SERVICES: SpaService[] = [
     fullDesc:
       'Calming botanical essential oils paired with long, flowing Swedish strokes to quiet the nervous system and boost circulation.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrABSgGFzL7Z8AaJjRB9a4dtmTv2QI0YIJnUL8gPocJAh6eEk8PrldnLHOcNoyZv_gLbmAA_P_ckXyVtZ_mZ9lHUskB35Cb7vwjjkM6WqSTxhjFX-xzErD_7KgkIZATorqKpv7OGKLG5hfs4FEldZLRhGviy3s0SnhhzJ-ExHCZgK5C0rXmswpB0rjemQcEOUBBT4qY_KKjKpdpV2tB7ei93v1RgoEDtOoP-KCSopNYZenz_jYmozfd6ww',
+       'assets/aistudio/swedish.jpg',
     alt: 'Aroma and Swedish massage ritual',
   },
   {
@@ -106,7 +106,7 @@ export const SERVICES: SpaService[] = [
     fullDesc:
       'Smooth heated basalt stones placed along key energy points and glided with warm oil to melt deep-seated muscular fatigue.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDxQ4Lmm_44yu5MFeFs5aoL8T2fggw5JtTc4LKDFa0LFeZj7DI60g0OcJpjr6DTBjyVkKXqRanPeWfoaaF_Bze5wRXNcW6lNCbvHR71t9-gBjCldeqasG9LVES-pEZCngHVZ9xIIrkl0aDYpaX2TQk5oiaB0uDqYu73slUutYLSJJuctwgBW4TsOIyFGdwU2tDvgG1Z_SVpkJnmOOZ6pOz-ADzN1Ly6cbvkx9nU8JDRIK8xSJOF0vCC',
+      'assets/aistudio/hot stone.jpg',
     alt: 'Hot Stone Massage ritual',
   },
 ];
